@@ -1,0 +1,154 @@
+body {
+  background-color: #f4f0ed !important;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Poppins";
+}
+
+nav {
+  background-color: #3b2720 !important;
+}
+
+.logo {
+  color: #c9a96e;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+h2 {
+  color: #c9a96e;
+  text-align: center;
+}
+h3,
+h5 {
+  color: #3b2720;
+}
+
+.team-card,
+.menu-card {
+  border: none;
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.team-card:hover,
+.menu-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15) !important;
+}
+
+.card-header {
+  background-color: #3b2720;
+  color: white;
+  font-weight: 600;
+  text-align: center;
+  padding: 1rem;
+}
+
+.card-body {
+  background-color: #fdf6f0;
+  padding: 1.5rem;
+}
+
+.btn-primary {
+  background-color: #3b2720;
+  border-color: #3b2720;
+  color: #c9a96e;
+  font-weight: 500;
+}
+
+.btn-primary:hover {
+  background-color: #b5955e;
+  border-color: #b5955e;
+}
+
+main {
+  flex: 1;
+  padding: 2rem 0;
+}
+
+img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center !important;
+}
+
+.card-img-top {
+  width: 100% !important;
+  height: 250px !important;
+}
+
+.menu-card {
+  max-width: 350px;
+  margin: 0 auto;
+}
+
+.desarrolladores {
+  border-color: #b5955e;
+  color: #b5955e;
+}
+.desarrolladores:hover {
+  border-color: #b5955e;
+  color: #fff;
+  background-color: #b5955e;
+}
+
+.encabezado-contenido {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-direction: row;
+}
+
+.precio {
+  padding-bottom: 10px !important;
+  border-bottom: 3px solid #b19668;
+  color: #3b2720;
+}
+
+.detalles {
+  width: 1000px;
+  margin: auto;
+}
+
+.detalles .card {
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+
+.detalles .row {
+  min-height: 650px;
+  align-items: stretch;
+}
+
+
+.detalles .col-md-5 {
+  overflow: hidden;
+  display: flex;
+}
+
+.detalles .col-md-5 img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center !important;
+}
+
+
+.detalles .col-md-7 {
+  display: flex;
+  flex-direction: column;
+}
+
+.detalles .card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
